@@ -1,0 +1,13 @@
+{
+  "name": "Витримка - Гравіювання на Склі",
+  "short_name": "Витримка",
+  "lang": "uk",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14181a",
+  "theme_color": "#1c2124",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
